@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  web:
+    image: nginx:latest
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+    depends_on:
+      - app
+    networks:
+      - front-end
+
+  app:
+    build: ./app
+    volumes:
+      - ./app:/usr/src/app
+    environment:
+      - NODE_ENV=production
+    networks:
+      - front-end
+      - back-end
+
+  db:
+    image: mongo:latest
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - back-end
+
+volumes:
+  mongo-data:
+
+networks:
+  front-end:
+  back-end:

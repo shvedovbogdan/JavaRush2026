@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .  # Контекст для збірки — поточна директорія
+      dockerfile: Dockerfile  # Вказівка файлу Dockerfile для збірки
+    image: myapp:latest  # Ім'я образу, створеного з Dockerfile
+    container_name: myapp_container  # Ім'я контейнера

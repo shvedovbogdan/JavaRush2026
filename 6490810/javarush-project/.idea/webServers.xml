@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="9473012a-f960-4fb4-999f-bec807241e26" name="\\Hpv2\d\python-project" url="http://localhost">
+        <fileTransfer mountedRoot="\\Hpv2\d\python-project" accessType="MOUNT" port="0" />
+      </webServer>
+    </option>
+  </component>
+</project>

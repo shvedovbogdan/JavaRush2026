@@ -1,0 +1,1 @@
+document.querySelector('.load-more').textContent = 'Завантажити ще';

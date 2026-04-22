@@ -11246,3 +11246,11 @@ WARNING: 6 Після збереження змін необхідно вийт�
 WARNING: 7 За допомогою команди `cat` вміст файлу `example4.txt` повинен бути виведений на екран.
 квіт. 22, 2026 11:01:49 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
 WARNING: 8 Усі кроки від створення файлу до виведення його вмісту на екран повинні бути виконані у зазначеній послідовності.
+квіт. 22, 2026 11:10:03 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 22, 2026 11:10:03 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 22, 2026 11:10:03 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 22, 2026 11:10:03 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
