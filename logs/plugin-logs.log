@@ -11254,3 +11254,175 @@ INFO: Project javarush-project closed
 INFO: Synchronizers stopped
 квіт. 22, 2026 11:10:03 ПП com.homework.plugin.MyPluginProjectCloser canClose
 INFO: Project javarush-project closed
+квіт. 23, 2026 12:37:48 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 23, 2026 12:37:48 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 23, 2026 12:37:48 ДП com.homework.plugin.service.IdeaInterfaceService setUpPluginInterface
+INFO: Plugin interface set.
+квіт. 23, 2026 12:37:48 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isAuthenticated : true
+квіт. 23, 2026 12:37:48 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isCurrentProjectEqualToNeeded : true
+квіт. 23, 2026 12:37:48 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: Starting tool window initiation
+квіт. 23, 2026 12:40:51 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 23, 2026 12:40:51 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 23, 2026 12:40:51 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 23, 2026 12:40:51 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 23, 2026 12:41:09 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 23, 2026 12:41:09 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 23, 2026 12:41:10 ДП com.homework.plugin.service.IdeaInterfaceService setUpPluginInterface
+INFO: Plugin interface set.
+квіт. 23, 2026 12:41:10 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isAuthenticated : true
+квіт. 23, 2026 12:41:10 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isCurrentProjectEqualToNeeded : true
+квіт. 23, 2026 12:41:10 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: Starting tool window initiation
+квіт. 23, 2026 12:41:26 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.system.linux.level01.task01 received.
+квіт. 23, 2026 12:41:27 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 23, 2026 12:41:27 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:147 y:26| Location on screen : java.awt.Point[x=1116,y=768]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(147,26),absolute(1116,768),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@27b18ba6,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 23, 2026 12:41:27 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 23, 2026 12:41:27 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 23, 2026 12:41:49 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.system.linux.level01.task01
+квіт. 23, 2026 12:41:49 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.system.linux.level01.task01 on the server.
+квіт. 23, 2026 12:41:49 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.system.linux.level01.task01 received.
+квіт. 23, 2026 12:41:55 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Скрипт повинен використовувати стандартну команду `whoami` для визначення поточного користувача.
+квіт. 23, 2026 12:41:55 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Скрипт повинен вивести на екран ім&#39;я користувача, від імені якого виконано команду.
+квіт. 23, 2026 12:41:55 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Реалізація задачі повинна демонструвати базові принципи роботи з терміналом.
+квіт. 23, 2026 12:42:05 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.system.linux.level01.task01 received.
+квіт. 23, 2026 12:42:06 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 23, 2026 12:42:06 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:112 y:26| Location on screen : java.awt.Point[x=1081,y=768]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(112,26),absolute(1081,768),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@7f97881a,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 23, 2026 12:42:06 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 23, 2026 12:42:06 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 23, 2026 12:59:16 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 23, 2026 12:59:16 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 23, 2026 12:59:16 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 23, 2026 12:59:17 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 23, 2026 1:00:21 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 23, 2026 1:00:22 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 23, 2026 1:00:22 ДП com.homework.plugin.service.IdeaInterfaceService setUpPluginInterface
+INFO: Plugin interface set.
+квіт. 23, 2026 1:00:22 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isAuthenticated : true
+квіт. 23, 2026 1:00:22 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isCurrentProjectEqualToNeeded : true
+квіт. 23, 2026 1:00:22 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: Starting tool window initiation
+квіт. 23, 2026 1:04:56 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.system.linux.level01.task17 received.
+квіт. 23, 2026 1:04:58 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 23, 2026 1:04:58 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:141 y:30| Location on screen : java.awt.Point[x=1110,y=772]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(141,30),absolute(1110,772),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@724a31a6,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 23, 2026 1:04:58 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 23, 2026 1:04:58 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.system.linux.level01.task17 received.
+квіт. 23, 2026 1:04:58 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 23, 2026 1:04:58 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.system.linux.level01.task17 downloaded.
+квіт. 23, 2026 1:04:58 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.system.linux.level01.task17 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\system\linux\level01\task17 directory.
+квіт. 23, 2026 1:23:58 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.system.linux.level01.task17
+квіт. 23, 2026 1:23:58 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.system.linux.level01.task17 on the server.
+квіт. 23, 2026 1:23:58 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.system.linux.level01.task17 received.
+квіт. 23, 2026 1:24:07 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 У домашній директорії має бути створена нова директорія з ім&#39;ям `task1` із використанням відповідної команди.
+квіт. 23, 2026 1:24:07 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Після створення директорії необхідно виконати перехід у неї за допомогою команди `cd`.
+квіт. 23, 2026 1:24:07 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 У директорії `task1` має бути створений порожній текстовий файл з ім&#39;ям `testfile.txt` із використанням команди `touch`.
+квіт. 23, 2026 1:24:07 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Файл `testfile.txt` має бути відкритий у текстовому редакторі `nano`, і в нього необхідно додати текст &quot;Hello, Linux World!&quot;.
+квіт. 23, 2026 1:24:07 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Після внесення змін у файл необхідно зберегти текст і вийти з редактора `nano`.
+квіт. 23, 2026 1:24:07 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 6 Для виводу вмісту файлу `testfile.txt` необхідно використовувати команду `cat`.
+квіт. 23, 2026 1:24:07 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 7 Вміст файлу при виконанні команди `cat` має відповідати тексту &quot;Hello, Linux World!&quot;.
+квіт. 23, 2026 1:24:18 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.system.linux.level01.task19 received.
+квіт. 23, 2026 1:24:20 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 23, 2026 1:24:20 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:64 y:28| Location on screen : java.awt.Point[x=1033,y=770]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(64,28),absolute(1033,770),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@7e04c874,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 23, 2026 1:24:20 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 23, 2026 1:24:20 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.system.linux.level01.task19 received.
+квіт. 23, 2026 1:24:20 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 23, 2026 1:24:20 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.system.linux.level01.task19 downloaded.
+квіт. 23, 2026 1:24:20 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.system.linux.level01.task19 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\system\linux\level01\task19 directory.
+квіт. 23, 2026 1:25:19 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.system.linux.level01.task19
+квіт. 23, 2026 1:25:19 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.system.linux.level01.task19 on the server.
+квіт. 23, 2026 1:25:19 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.system.linux.level01.task19 received.
+квіт. 23, 2026 1:25:31 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Користувач повинен використовувати команду `mkdir` для створення директорії з ім&#39;ям task3 у домашній директорії.
+квіт. 23, 2026 1:25:31 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Користувач повинен використовувати команду `cd` для переходу у створену директорію task3.
+квіт. 23, 2026 1:25:31 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Користувач повинен використовувати команду `echo` або текстовий редактор (наприклад, `nano`) для створення файлу testfile.txt і додавання тексту &quot;Hello, Linux World!&quot;.
+квіт. 23, 2026 1:25:31 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Користувач повинен використовувати команду `mkdir` для створення піддиректорії з ім&#39;ям backup всередині task3.
+квіт. 23, 2026 1:25:31 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Користувач повинен використовувати команду `cp` для копіювання файлу testfile.txt у піддиректорію backup з новим іменем backup_testfile.txt.
+квіт. 23, 2026 1:25:31 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 6 Користувач повинен використовувати команду `ls` для перевірки, що файл testfile.txt все ще знаходиться у поточній директорії task3.
+квіт. 23, 2026 1:25:31 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 7 Користувач повинен використовувати команду `ls backup` для перевірки, що файл backup_testfile.txt знаходиться у піддиректорії backup.
+квіт. 23, 2026 1:25:44 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.system.linux.level02.task01 received.
+квіт. 23, 2026 1:25:46 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 23, 2026 1:25:46 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:116 y:17| Location on screen : java.awt.Point[x=1085,y=759]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(116,17),absolute(1085,759),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@700c25ed,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 23, 2026 1:25:46 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 23, 2026 1:25:46 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.system.linux.level02.task01 received.
+квіт. 23, 2026 1:25:46 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 23, 2026 1:25:46 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.system.linux.level02.task01 downloaded.
+квіт. 23, 2026 1:25:46 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.system.linux.level02.task01 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\system\linux\level02\task01 directory.
