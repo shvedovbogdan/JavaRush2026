@@ -11426,3 +11426,98 @@ INFO: Task selected
 INFO: Task file for task ua.javarush.system.linux.level02.task01 downloaded.
 квіт. 23, 2026 1:25:46 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
 INFO: Task file for task ua.javarush.system.linux.level02.task01 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\system\linux\level02\task01 directory.
+квіт. 23, 2026 10:44:51 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 23, 2026 10:44:51 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 23, 2026 10:44:52 ДП com.homework.plugin.service.IdeaInterfaceService setUpPluginInterface
+INFO: Plugin interface set.
+квіт. 23, 2026 10:44:52 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isAuthenticated : true
+квіт. 23, 2026 10:44:52 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isCurrentProjectEqualToNeeded : true
+квіт. 23, 2026 10:44:52 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: Starting tool window initiation
+квіт. 23, 2026 11:35:40 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 23, 2026 11:35:40 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 23, 2026 11:35:40 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 23, 2026 11:35:40 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 25, 2026 9:57:53 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 25, 2026 9:57:53 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 25, 2026 9:57:53 ДП com.homework.plugin.service.IdeaInterfaceService setUpPluginInterface
+INFO: Plugin interface set.
+квіт. 25, 2026 9:57:53 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isAuthenticated : true
+квіт. 25, 2026 9:57:53 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isCurrentProjectEqualToNeeded : true
+квіт. 25, 2026 9:57:53 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: Starting tool window initiation
+квіт. 25, 2026 9:58:11 ДП com.homework.plugin.ui.PluginImageUtil downloadImageFromUrl
+SEVERE: Error while downloading image from url https://cdn.javarush.com/images/avatar/c1d3cb9b-eb87-416f-93bd-f23b3e0536a4/original.jpeg
+java.nio.file.FileSystemException: C:\Users\bogdan\javarush\6490810\icons\avatar\origin.png: The process cannot access the file because it is being used by another process
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:94)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:106)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:112)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.implDelete(WindowsFileSystemProvider.java:269)
+	at java.base/sun.nio.fs.AbstractFileSystemProvider.deleteIfExists(AbstractFileSystemProvider.java:110)
+	at com.intellij.platform.core.nio.fs.TracingFileSystemProvider.deleteIfExists(TracingFileSystemProvider.java:68)
+	at java.base/java.nio.file.Files.deleteIfExists(Files.java:1087)
+	at java.base/java.nio.file.Files.copy(Files.java:2849)
+	at com.homework.plugin.ui.PluginImageUtil.downloadImageFromUrl(PluginImageUtil.java:82)
+	at com.homework.plugin.ui.PluginImageUtil.downloadAndSaveUserAvatar(PluginImageUtil.java:97)
+	at com.homework.plugin.service.synchronizer.SynchronizeManager.lambda$synchronizeAvatar$1(SynchronizeManager.java:101)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:309)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+квіт. 25, 2026 4:14:25 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 25, 2026 4:14:25 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 25, 2026 4:14:25 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 25, 2026 4:14:25 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 25, 2026 4:18:14 ПП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project Welcome ...
+квіт. 25, 2026 4:18:14 ПП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project Welcome ...
+квіт. 25, 2026 4:18:14 ПП com.homework.plugin.service.IdeaInterfaceService setUpPluginInterface
+INFO: Plugin interface set.
+квіт. 25, 2026 4:18:14 ПП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isAuthenticated : false
+квіт. 25, 2026 4:19:28 ПП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project Welcome ...
+квіт. 25, 2026 4:19:28 ПП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project Welcome ...
+квіт. 25, 2026 4:19:28 ПП com.homework.plugin.service.IdeaInterfaceService setUpPluginInterface
+INFO: Plugin interface set.
+квіт. 25, 2026 4:19:28 ПП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isAuthenticated : false
+квіт. 25, 2026 4:22:33 ПП com.homework.plugin.client.PluginHttpClient loginWithSecretKey
+INFO: Login completed
+квіт. 25, 2026 4:22:33 ПП com.homework.plugin.service.AuthenticationService lambda$loginCompleted$0
+INFO: UserInfo received
+квіт. 25, 2026 4:22:48 ПП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 25, 2026 4:22:48 ПП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 25, 2026 4:22:55 ПП com.homework.plugin.toolwindow.TaskViewToolWindowFactory getTaskTreeFromServer
+INFO: Task map received from server. 1709 tasks.
+квіт. 25, 2026 4:22:55 ПП com.homework.plugin.service.IdeaInterfaceService setUpPluginInterface
+INFO: Plugin interface set.
+квіт. 25, 2026 4:22:55 ПП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isAuthenticated : true
+квіт. 25, 2026 4:22:55 ПП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isCurrentProjectEqualToNeeded : true
+квіт. 25, 2026 4:22:55 ПП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: Starting tool window initiation
