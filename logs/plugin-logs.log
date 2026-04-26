@@ -11521,3 +11521,461 @@ INFO: isAuthenticated : true
 INFO: isCurrentProjectEqualToNeeded : true
 квіт. 25, 2026 4:22:55 ПП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
 INFO: Starting tool window initiation
+квіт. 25, 2026 4:28:23 ПП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task01 received.
+квіт. 25, 2026 4:28:24 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 25, 2026 4:28:24 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:59 y:10| Location on screen : java.awt.Point[x=1028,y=748]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(59,10),absolute(1028,748),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@36a66633,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Open,defaultCapable=true]
+квіт. 25, 2026 4:28:24 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 25, 2026 4:28:24 ПП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task01 received.
+квіт. 25, 2026 4:28:24 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 25, 2026 4:28:25 ПП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task01 downloaded.
+квіт. 25, 2026 4:28:25 ПП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task01 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task01 directory.
+квіт. 25, 2026 4:36:49 ПП com.homework.plugin.service.AuthenticationService logout
+INFO: Synchronizers stopped.
+квіт. 25, 2026 4:36:49 ПП com.homework.plugin.service.AuthenticationService logout
+INFO: Logout completed.
+квіт. 25, 2026 4:36:54 ПП com.homework.plugin.client.PluginHttpClient loginWithSecretKey
+INFO: Login completed
+квіт. 25, 2026 4:36:54 ПП com.homework.plugin.service.AuthenticationService lambda$loginCompleted$0
+INFO: UserInfo received
+квіт. 26, 2026 8:27:20 ДП com.homework.plugin.service.AuthenticationService logout
+INFO: Synchronizers stopped.
+квіт. 26, 2026 8:27:20 ДП com.homework.plugin.service.AuthenticationService logout
+INFO: Logout completed.
+квіт. 26, 2026 8:28:16 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 26, 2026 8:28:16 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 26, 2026 8:28:16 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 26, 2026 8:28:16 ДП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 26, 2026 8:30:31 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 26, 2026 8:30:31 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 26, 2026 8:30:31 ДП com.homework.plugin.service.IdeaInterfaceService setUpPluginInterface
+INFO: Plugin interface set.
+квіт. 26, 2026 8:30:31 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isAuthenticated : false
+квіт. 26, 2026 8:31:09 ДП com.homework.plugin.client.PluginHttpClient loginWithSecretKey
+INFO: Login completed
+квіт. 26, 2026 8:31:10 ДП com.homework.plugin.service.AuthenticationService lambda$loginCompleted$0
+INFO: UserInfo received
+квіт. 26, 2026 8:31:16 ДП com.homework.plugin.toolwindow.TaskViewToolWindowFactory getTaskTreeFromServer
+INFO: Task map received from server. 1709 tasks.
+квіт. 26, 2026 8:31:19 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task01 received.
+квіт. 26, 2026 8:31:20 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:31:20 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:194 y:28| Location on screen : java.awt.Point[x=1163,y=770]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(194,28),absolute(1163,770),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@284e7e6a,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:31:20 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:31:20 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:31:23 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task01
+квіт. 26, 2026 8:31:23 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task01 on the server.
+квіт. 26, 2026 8:31:23 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task01 received.
+квіт. 26, 2026 8:31:25 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Робота програми повинна призводити до виникнення винятку ZeroDivisionError.
+квіт. 26, 2026 8:31:31 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task02 received.
+квіт. 26, 2026 8:31:33 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:31:33 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:77 y:31| Location on screen : java.awt.Point[x=1046,y=773]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(77,31),absolute(1046,773),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@90d354b,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:31:33 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:31:33 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task02 received.
+квіт. 26, 2026 8:31:33 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:31:33 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task02 downloaded.
+квіт. 26, 2026 8:31:33 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task02 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task02 directory.
+квіт. 26, 2026 8:32:11 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task02
+квіт. 26, 2026 8:32:11 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task02 on the server.
+квіт. 26, 2026 8:32:11 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task02 received.
+квіт. 26, 2026 8:32:14 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна створити та викликати виключення TypeError.
+квіт. 26, 2026 8:32:18 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task03 received.
+квіт. 26, 2026 8:32:19 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:32:19 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:111 y:20| Location on screen : java.awt.Point[x=1080,y=762]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(111,20),absolute(1080,762),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@73cead18,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:32:19 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:32:19 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task03 received.
+квіт. 26, 2026 8:32:19 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:32:19 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task03 downloaded.
+квіт. 26, 2026 8:32:19 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task03 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task03 directory.
+квіт. 26, 2026 8:32:48 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task03
+квіт. 26, 2026 8:32:48 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task03 on the server.
+квіт. 26, 2026 8:32:48 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task03 received.
+квіт. 26, 2026 8:32:51 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна містити код, який викликає NameError.
+квіт. 26, 2026 8:32:55 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task04 received.
+квіт. 26, 2026 8:32:56 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:32:56 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:134 y:14| Location on screen : java.awt.Point[x=1103,y=756]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(134,14),absolute(1103,756),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@92f89fe,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:32:56 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:32:56 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task04 received.
+квіт. 26, 2026 8:32:56 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:32:56 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task04 downloaded.
+квіт. 26, 2026 8:32:56 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task04 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task04 directory.
+квіт. 26, 2026 8:33:30 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task04
+квіт. 26, 2026 8:33:30 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task04 on the server.
+квіт. 26, 2026 8:33:30 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task04 received.
+квіт. 26, 2026 8:33:33 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна містити код, що викликає SyntaxError.
+квіт. 26, 2026 8:34:55 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task04
+квіт. 26, 2026 8:34:55 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task04 on the server.
+квіт. 26, 2026 8:34:55 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task04 received.
+квіт. 26, 2026 8:34:57 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна містити код, що викликає SyntaxError.
+квіт. 26, 2026 8:35:02 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task05 received.
+квіт. 26, 2026 8:35:03 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:35:03 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:186 y:22| Location on screen : java.awt.Point[x=1155,y=764]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(186,22),absolute(1155,764),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@352fc984,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:35:03 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:35:03 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task05 received.
+квіт. 26, 2026 8:35:03 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:35:04 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task05 downloaded.
+квіт. 26, 2026 8:35:04 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task05 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task05 directory.
+квіт. 26, 2026 8:41:13 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task05
+квіт. 26, 2026 8:41:13 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task05 on the server.
+квіт. 26, 2026 8:41:13 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task05 received.
+квіт. 26, 2026 8:41:19 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Функція safe_division повинна обробляти виняток ZeroDivisionError, який виникає при діленні на нуль, і повертати повідомлення про помилку.
+квіт. 26, 2026 8:41:19 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Функція safe_division повинна обробляти виняток TypeError, який виникає при передачі некоректних значень (наприклад, рядки замість чисел), і повертати відповідне повідомлення про помилку.
+квіт. 26, 2026 8:41:19 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Функція safe_division повинна повертати результат ділення у випадку, якщо вхідні дані коректні і ділення не на нуль.
+квіт. 26, 2026 8:41:19 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Функція повинна мати блок try-except, який коректно обробляє всі можливі винятки, пов&#39;язані з некоректним вводом і діленням на нуль.
+квіт. 26, 2026 8:41:26 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task06 received.
+квіт. 26, 2026 8:41:28 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:41:28 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:145 y:31| Location on screen : java.awt.Point[x=1114,y=773]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(145,31),absolute(1114,773),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@50c5afbe,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:41:28 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:41:28 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task06 received.
+квіт. 26, 2026 8:41:28 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:41:28 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task06 downloaded.
+квіт. 26, 2026 8:41:28 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task06 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task06 directory.
+квіт. 26, 2026 8:42:08 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task06
+квіт. 26, 2026 8:42:08 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task06 on the server.
+квіт. 26, 2026 8:42:08 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task06 received.
+квіт. 26, 2026 8:42:13 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна включати функцію з назвою convert_and_sum, яка приймає два аргументи у вигляді рядків.
+квіт. 26, 2026 8:42:13 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Функція convert_and_sum повинна перетворювати передані рядки у цілі числа.
+квіт. 26, 2026 8:42:13 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Функція convert_and_sum повинна повертати суму двох перетворених чисел.
+квіт. 26, 2026 8:42:13 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Функція convert_and_sum повинна обробляти виключення, що виникають при перетворенні рядків у цілі числа, і коректно обробляти некоректні значення.
+квіт. 26, 2026 8:42:21 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task07 received.
+квіт. 26, 2026 8:42:22 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:42:22 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:130 y:32| Location on screen : java.awt.Point[x=1099,y=774]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(130,32),absolute(1099,774),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@27bd3099,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:42:22 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:42:22 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task07 received.
+квіт. 26, 2026 8:42:22 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:42:22 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task07 downloaded.
+квіт. 26, 2026 8:42:22 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task07 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task07 directory.
+квіт. 26, 2026 8:48:19 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task07
+квіт. 26, 2026 8:48:19 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task07 on the server.
+квіт. 26, 2026 8:48:19 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task07 received.
+квіт. 26, 2026 8:48:23 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 У коді повинна бути функція process_input.
+квіт. 26, 2026 8:48:23 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Функція process_input повинна приймати рядок.
+квіт. 26, 2026 8:48:23 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Функція process_input повинна намагатися перетворити рядок в ціле число.
+квіт. 26, 2026 8:48:23 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Якщо перетворення успішне, функція повинна повертати квадрат числа.
+квіт. 26, 2026 8:48:23 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Функція повинна обробляти ValueError і виводити повідомлення про помилку, якщо рядок не є числом.
+квіт. 26, 2026 8:48:23 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 6 Функція повинна обробляти IndexError і виводити повідомлення про помилку, якщо рядок порожній.
+квіт. 26, 2026 8:49:04 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task08 received.
+квіт. 26, 2026 8:49:05 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:49:05 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:95 y:28| Location on screen : java.awt.Point[x=1064,y=770]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(95,28),absolute(1064,770),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@313f7b8d,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:49:05 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:49:05 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task08 received.
+квіт. 26, 2026 8:49:05 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:49:05 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task08 downloaded.
+квіт. 26, 2026 8:49:06 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task08 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task08 directory.
+квіт. 26, 2026 8:50:22 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task08
+квіт. 26, 2026 8:50:22 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task08 on the server.
+квіт. 26, 2026 8:50:22 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task08 received.
+квіт. 26, 2026 8:50:28 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Функція read_integer повинна намагатися перетворити переданий рядок у ціле число за допомогою функції int().
+квіт. 26, 2026 8:50:28 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Якщо при перетворенні рядка в ціле число виникає виняток ValueError, функція повинна обробити цей виняток.
+квіт. 26, 2026 8:50:28 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 У блоці except функція повинна вивести аргументи помилки і тип помилки, використовуючи print().
+квіт. 26, 2026 8:50:28 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Функція повинна зберегти виняток, що виник при обробці ValueError, у змінній.
+квіт. 26, 2026 8:50:28 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Функція повинна вивести збережений виняток за межами блока except, використовуючи print().
+квіт. 26, 2026 8:50:56 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task09 received.
+квіт. 26, 2026 8:50:58 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:50:58 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:187 y:24| Location on screen : java.awt.Point[x=1156,y=766]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(187,24),absolute(1156,766),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@38bfb8c0,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:50:58 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:50:58 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task09 received.
+квіт. 26, 2026 8:50:58 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:50:58 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task09 downloaded.
+квіт. 26, 2026 8:50:58 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task09 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task09 directory.
+квіт. 26, 2026 8:51:44 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task09
+квіт. 26, 2026 8:51:44 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task09 on the server.
+квіт. 26, 2026 8:51:44 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task09 received.
+квіт. 26, 2026 8:51:48 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна імпортувати модуль traceback для використання його функціональності.
+квіт. 26, 2026 8:51:48 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна включати функцію divide_numbers, яка приймає два аргументи.
+квіт. 26, 2026 8:51:48 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Функція divide_numbers повинна виконувати ділення першого аргументу на другий і перехоплювати виключення ZeroDivisionError.
+квіт. 26, 2026 8:51:48 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Якщо виникає виключення ZeroDivisionError, функція divide_numbers повинна виводити стек-трейс з використанням модуля traceback.
+квіт. 26, 2026 8:51:54 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task10 received.
+квіт. 26, 2026 8:51:56 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:51:56 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:124 y:31| Location on screen : java.awt.Point[x=1093,y=773]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(124,31),absolute(1093,773),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@3488251b,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:51:56 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:51:56 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task10 received.
+квіт. 26, 2026 8:51:56 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:51:56 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task10 downloaded.
+квіт. 26, 2026 8:51:56 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task10 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task10 directory.
+квіт. 26, 2026 8:52:52 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task10
+квіт. 26, 2026 8:52:52 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task10 on the server.
+квіт. 26, 2026 8:52:52 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task10 received.
+квіт. 26, 2026 8:52:56 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна включати функцію complex_operation, яка викликає декілька вкладених функцій і може викликати виключення.
+квіт. 26, 2026 8:52:56 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Функція complex_operation повинна перехоплювати виниклі виключення за допомогою конструкції try-except.
+квіт. 26, 2026 8:52:56 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 При виникненні виключення, функція complex_operation повинна використовувати traceback.extract_tb() для витягнення &quot;сирих&quot; відомостей про трасування стека.
+квіт. 26, 2026 8:52:56 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Функція complex_operation повинна виводити файл, рядок, ім&#39;я функції і текст рядка для кожного фрейму стека.
+квіт. 26, 2026 8:53:10 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task11 received.
+квіт. 26, 2026 8:53:12 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:53:12 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:140 y:15| Location on screen : java.awt.Point[x=1109,y=757]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(140,15),absolute(1109,757),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@43f72c02,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:53:12 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:53:12 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task11 received.
+квіт. 26, 2026 8:53:12 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:53:12 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task11 downloaded.
+квіт. 26, 2026 8:53:12 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task11 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task11 directory.
+квіт. 26, 2026 8:54:55 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task11
+квіт. 26, 2026 8:54:55 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task11 on the server.
+квіт. 26, 2026 8:54:55 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task11 received.
+квіт. 26, 2026 8:55:00 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Функція check_positive повинна приймати один аргумент, який є числом.
+квіт. 26, 2026 8:55:00 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Функція повинна перевіряти, чи є передане число більше нуля.
+квіт. 26, 2026 8:55:00 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Якщо число від&#39;ємне або дорівнює нулю, функція повинна викликати виключення ValueError з повідомленням &quot;Number must be positive&quot;.
+квіт. 26, 2026 8:55:00 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Якщо число додатне, функція повинна завершуватися без виклику виключень.
+квіт. 26, 2026 8:55:07 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task12 received.
+квіт. 26, 2026 8:55:09 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:55:09 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:136 y:23| Location on screen : java.awt.Point[x=1105,y=765]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(136,23),absolute(1105,765),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@64f63848,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:55:09 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:55:09 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task12 received.
+квіт. 26, 2026 8:55:10 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:55:10 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task12 downloaded.
+квіт. 26, 2026 8:55:10 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task12 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task12 directory.
+квіт. 26, 2026 8:56:36 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task12
+квіт. 26, 2026 8:56:36 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task12 on the server.
+квіт. 26, 2026 8:56:36 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task12 received.
+квіт. 26, 2026 8:56:46 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна перевіряти, що введений рядок не порожній. У разі порожнього рядка має запускатись виняток ValueError з повідомленням &quot;Input cannot be empty&quot;.
+квіт. 26, 2026 8:56:46 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна перевіряти, що довжина введеного рядка не перевищує 10 символів. У випадку, якщо довжина рядка перевищує 10 символів, має запускатись виняток ValueError з повідомленням &quot;Input is too long&quot;.
+квіт. 26, 2026 8:56:46 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Програма повинна визначати користувацький виняток InputValidationError.
+квіт. 26, 2026 8:56:46 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна перехоплювати винятки ValueError і переупаковувати їх у користувацький виняток InputValidationError, зберігши початковий виняток як причину.
+квіт. 26, 2026 8:56:46 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Програма повинна включати функцію validate_input, яка приймає рядок і реалізує описану вище логіку перевірки та обробки винятків.
+квіт. 26, 2026 8:58:01 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task12
+квіт. 26, 2026 8:58:01 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task12 on the server.
+квіт. 26, 2026 8:58:01 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task12 received.
+квіт. 26, 2026 8:58:13 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна перевіряти, що введений рядок не порожній. У разі порожнього рядка має запускатись виняток ValueError з повідомленням &quot;Input cannot be empty&quot;.
+квіт. 26, 2026 8:58:13 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна перевіряти, що довжина введеного рядка не перевищує 10 символів. У випадку, якщо довжина рядка перевищує 10 символів, має запускатись виняток ValueError з повідомленням &quot;Input is too long&quot;.
+квіт. 26, 2026 8:58:13 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Програма повинна визначати користувацький виняток InputValidationError.
+квіт. 26, 2026 8:58:13 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна перехоплювати винятки ValueError і переупаковувати їх у користувацький виняток InputValidationError, зберігши початковий виняток як причину.
+квіт. 26, 2026 8:58:13 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Програма повинна включати функцію validate_input, яка приймає рядок і реалізує описану вище логіку перевірки та обробки винятків.
+квіт. 26, 2026 8:59:12 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task12
+квіт. 26, 2026 8:59:12 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task12 on the server.
+квіт. 26, 2026 8:59:12 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task12 received.
+квіт. 26, 2026 8:59:19 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна перевіряти, що введений рядок не порожній. У разі порожнього рядка має запускатись виняток ValueError з повідомленням &quot;Input cannot be empty&quot;.
+квіт. 26, 2026 8:59:19 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна перевіряти, що довжина введеного рядка не перевищує 10 символів. У випадку, якщо довжина рядка перевищує 10 символів, має запускатись виняток ValueError з повідомленням &quot;Input is too long&quot;.
+квіт. 26, 2026 8:59:19 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Програма повинна визначати користувацький виняток InputValidationError.
+квіт. 26, 2026 8:59:19 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна перехоплювати винятки ValueError і переупаковувати їх у користувацький виняток InputValidationError, зберігши початковий виняток як причину.
+квіт. 26, 2026 8:59:19 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Програма повинна включати функцію validate_input, яка приймає рядок і реалізує описану вище логіку перевірки та обробки винятків.
+квіт. 26, 2026 8:59:26 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level10.task13 received.
+квіт. 26, 2026 8:59:28 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 8:59:28 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:173 y:2| Location on screen : java.awt.Point[x=1142,y=744]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(173,2),absolute(1142,744),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@38a48054,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 8:59:28 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 8:59:28 ДП com.homework.plugin.service.lang.TaskFilesService downloadTaskFiles
+INFO: Task files for task ua.javarush.python.core.level10.task13 received.
+квіт. 26, 2026 8:59:28 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 8:59:28 ДП com.homework.plugin.service.TaskDispatcher$DownloadTaskFilesCallback accept
+INFO: Task file for task ua.javarush.python.core.level10.task13 downloaded.
+квіт. 26, 2026 8:59:28 ДП com.homework.plugin.service.lang.TaskFilesService saveFilesOnDisk
+INFO: Task file for task ua.javarush.python.core.level10.task13 saved on disk in C:\Users\bogdan\javarush\6490810\javarush-project\src\ua\javarush\python\core\level10\task13 directory.
+квіт. 26, 2026 9:00:09 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level10.task13
+квіт. 26, 2026 9:00:09 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level10.task13 on the server.
+квіт. 26, 2026 9:00:09 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level10.task13 received.
+квіт. 26, 2026 9:00:15 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна включати визначення користувацького виключення InvalidAgeError.
+квіт. 26, 2026 9:00:15 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна включати функцію check_age, яка перевіряє, щоб вік був у межах від 0 до 150.
+квіт. 26, 2026 9:00:15 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Функція check_age повинна викидати виключення InvalidAgeError, якщо вік менше 0 або більше 150.
+квіт. 26, 2026 9:00:15 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна включати блок try-except для обробки виключення InvalidAgeError, викинутого функцією check_age.
