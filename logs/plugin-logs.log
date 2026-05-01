@@ -13727,3 +13727,309 @@ INFO: MouseEvent recieved : x:151 y:16| Location on screen : java.awt.Point[x=11
 INFO: PopUpClosed
 квіт. 26, 2026 11:22:56 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
 INFO: Task selected
+квіт. 26, 2026 11:24:42 ПП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level13.task18
+квіт. 26, 2026 11:24:42 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level13.task18 on the server.
+квіт. 26, 2026 11:24:42 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level13.task18 received.
+квіт. 26, 2026 11:24:46 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна включати механізм для використання API ключа, необхідного для доступу до OpenWeatherMap API.
+квіт. 26, 2026 11:24:46 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна приймати назву міста як вхідний параметр для виконання запиту до API.
+квіт. 26, 2026 11:24:46 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Програма повинна надіслати запит до OpenWeatherMap API з використанням назви міста та API ключа, щоб отримати поточну погоду.
+квіт. 26, 2026 11:24:46 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна обробляти відповідь від OpenWeatherMap API та перевіряти наявність помилок у запиті.
+квіт. 26, 2026 11:24:46 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Програма повинна виводити поточну погоду в зазначеному місті в зручному для читання форматі.
+квіт. 26, 2026 11:26:16 ПП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level13.task18
+квіт. 26, 2026 11:26:16 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level13.task18 on the server.
+квіт. 26, 2026 11:26:16 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level13.task18 received.
+квіт. 26, 2026 11:26:21 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна включати механізм для використання API ключа, необхідного для доступу до OpenWeatherMap API.
+квіт. 26, 2026 11:26:21 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна приймати назву міста як вхідний параметр для виконання запиту до API.
+квіт. 26, 2026 11:26:21 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Програма повинна надіслати запит до OpenWeatherMap API з використанням назви міста та API ключа, щоб отримати поточну погоду.
+квіт. 26, 2026 11:26:21 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна обробляти відповідь від OpenWeatherMap API та перевіряти наявність помилок у запиті.
+квіт. 26, 2026 11:26:21 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Програма повинна виводити поточну погоду в зазначеному місті в зручному для читання форматі.
+квіт. 26, 2026 11:26:28 ПП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level13.task19 received.
+квіт. 26, 2026 11:26:30 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 11:26:30 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:146 y:22| Location on screen : java.awt.Point[x=1112,y=757]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(146,22),absolute(1112,757),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@1ea2d88e,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 11:26:30 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 11:26:30 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 11:33:37 ПП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level13.task19
+квіт. 26, 2026 11:33:37 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level13.task19 on the server.
+квіт. 26, 2026 11:33:37 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level13.task19 received.
+квіт. 26, 2026 11:33:41 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна включати використання OpenAI API для відправки запиту до моделі ChatGPT.
+квіт. 26, 2026 11:33:41 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна передбачати введення та використання API-ключа для аутентифікації користувача при зверненні до OpenAI API.
+квіт. 26, 2026 11:33:41 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Програма повинна відправляти запит з текстом повідомлення користувача до моделі ChatGPT через OpenAI API.
+квіт. 26, 2026 11:33:41 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна отримувати відповідь від моделі ChatGPT та виводити її користувачу.
+квіт. 26, 2026 11:33:48 ПП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level13.task20 received.
+квіт. 26, 2026 11:33:50 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 11:33:50 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:160 y:19| Location on screen : java.awt.Point[x=1126,y=754]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(160,19),absolute(1126,754),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@5db8377b,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 11:33:50 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 11:33:50 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 11:35:52 ПП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level13.task20
+квіт. 26, 2026 11:35:52 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level13.task20 on the server.
+квіт. 26, 2026 11:35:52 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level13.task20 received.
+квіт. 26, 2026 11:35:55 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна використовувати Google Cloud Vision API для аналізу зображення та розпізнавання об&#39;єктів.
+квіт. 26, 2026 11:35:55 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна передбачати можливість завантаження зображення, яке буде аналізуватись.
+квіт. 26, 2026 11:35:55 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Програма повинна надсилати запити до Google Cloud Vision API з зображенням для аналізу.
+квіт. 26, 2026 11:35:55 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна отримувати результати аналізу від Google Cloud Vision API та відображати розпізнані об&#39;єкти користувачеві.
+квіт. 26, 2026 11:36:24 ПП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level14.task01 received.
+квіт. 26, 2026 11:36:26 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 26, 2026 11:36:26 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:167 y:14| Location on screen : java.awt.Point[x=1133,y=749]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(167,14),absolute(1133,749),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@723ba1c5,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 26, 2026 11:36:26 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 26, 2026 11:36:26 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 26, 2026 11:39:36 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 26, 2026 11:39:36 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 26, 2026 11:39:36 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 26, 2026 11:39:36 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 27, 2026 10:35:51 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 27, 2026 10:35:51 ДП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 27, 2026 10:35:51 ДП com.homework.plugin.service.IdeaInterfaceService setUpPluginInterface
+INFO: Plugin interface set.
+квіт. 27, 2026 10:35:51 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isAuthenticated : true
+квіт. 27, 2026 10:35:51 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isCurrentProjectEqualToNeeded : true
+квіт. 27, 2026 10:35:51 ДП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: Starting tool window initiation
+квіт. 27, 2026 10:40:42 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level14.task01
+квіт. 27, 2026 10:40:42 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level14.task01 on the server.
+квіт. 27, 2026 10:40:42 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level14.task01 received.
+квіт. 27, 2026 10:40:46 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна включати клас Timer, який керує таймером для виконання заданої функції з затримкою.
+квіт. 27, 2026 10:40:46 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна включати функцію, яка буде виконуватись з затримкою, заданою за допомогою таймера.
+квіт. 27, 2026 10:40:46 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Програма повинна демонструвати можливість скасування (зупинки) таймера до того, як він спрацює.
+квіт. 27, 2026 10:40:46 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна ініціалізувати таймер з заданою затримкою і запустити його для виконання функції.
+квіт. 27, 2026 10:40:46 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Програма повинна містити логіку обробки скасування таймера, щоб забезпечити, що функція не буде виконана після скасування.
+квіт. 27, 2026 10:40:55 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level14.task02 received.
+квіт. 27, 2026 10:40:56 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 27, 2026 10:40:56 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:136 y:31| Location on screen : java.awt.Point[x=1102,y=766]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(136,31),absolute(1102,766),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@47d14058,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 27, 2026 10:40:57 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 27, 2026 10:40:57 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 27, 2026 10:41:50 ДП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level14.task02
+квіт. 27, 2026 10:41:50 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level14.task02 on the server.
+квіт. 27, 2026 10:41:50 ДП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level14.task02 received.
+квіт. 27, 2026 10:41:53 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна використовувати клас ThreadLocal для зберігання даних, які будуть унікальними для кожного потоку.
+квіт. 27, 2026 10:41:53 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна створювати та запускати кілька потоків.
+квіт. 27, 2026 10:41:53 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 У кожному потоці повинна бути можливість встановити та отримати унікальні дані, використовуючи об&#39;єкт ThreadLocal.
+квіт. 27, 2026 10:41:53 ДП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна виводити встановлені дані на консоль для кожного потоку, щоб продемонструвати, що дані дійсно унікальні для кожного потоку.
+квіт. 27, 2026 10:42:18 ДП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level14.task03 received.
+квіт. 27, 2026 10:42:20 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 27, 2026 10:42:20 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:123 y:29| Location on screen : java.awt.Point[x=1089,y=764]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(123,29),absolute(1089,764),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@4ebb6edb,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 27, 2026 10:42:20 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 27, 2026 10:42:20 ДП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 27, 2026 1:37:56 ПП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level14.task03
+квіт. 27, 2026 1:37:56 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level14.task03 on the server.
+квіт. 27, 2026 1:37:56 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level14.task03 received.
+квіт. 27, 2026 1:38:02 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна використовувати бібліотеку asyncio для створення та виконання асинхронних функцій.
+квіт. 27, 2026 1:38:02 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна містити кілька (мінімум дві) асинхронні функції, які виконують конкретні завдання.
+квіт. 27, 2026 1:38:02 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 У кожній з асинхронних функцій має використовуватися оператор await для очікування завершення іншої асинхронної функції.
+квіт. 27, 2026 1:38:02 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна включати основну функцію, яка запускає створені асинхронні функції та керує їх виконанням.
+квіт. 27, 2026 1:38:02 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Програма повинна використовувати asyncio.run для виконання основної функції, яка запускає асинхронні задачі.
+квіт. 27, 2026 1:38:10 ПП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level14.task04 received.
+квіт. 27, 2026 1:38:11 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 27, 2026 1:38:11 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:98 y:29| Location on screen : java.awt.Point[x=1064,y=764]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(98,29),absolute(1064,764),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@3ddcbc2,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 27, 2026 1:38:11 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 27, 2026 1:38:11 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 27, 2026 1:39:36 ПП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level14.task04
+квіт. 27, 2026 1:39:36 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level14.task04 on the server.
+квіт. 27, 2026 1:39:36 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level14.task04 received.
+квіт. 27, 2026 1:39:41 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна імпортувати модуль asyncio, щоб використовувати його функції та класи для створення та виконання асинхронних завдань.
+квіт. 27, 2026 1:39:41 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна містити щонайменше дві асинхронні функції (task1 та task2), які виконують якісь дії (наприклад, імітація затримки за допомогою asyncio.sleep()).
+квіт. 27, 2026 1:39:41 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Програма повинна використовувати функцію asyncio.gather() для запуску декількох асинхронних завдань паралельно.
+квіт. 27, 2026 1:39:41 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна збирати результати виконання всіх асинхронних завдань, переданих у asyncio.gather().
+квіт. 27, 2026 1:39:41 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Програма повинна запускати подієвий цикл за допомогою asyncio.run(), щоб виконати асинхронні завдання та отримати їх результати.
+квіт. 27, 2026 1:39:49 ПП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level14.task05 received.
+квіт. 27, 2026 1:39:51 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 27, 2026 1:39:51 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:115 y:34| Location on screen : java.awt.Point[x=1081,y=769]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(115,34),absolute(1081,769),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@4b18537,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 27, 2026 1:39:51 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 27, 2026 1:39:51 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 27, 2026 1:41:01 ПП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level14.task05
+квіт. 27, 2026 1:41:01 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level14.task05 on the server.
+квіт. 27, 2026 1:41:01 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level14.task05 received.
+квіт. 27, 2026 1:41:07 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна використовувати асинхронні функції, визначені за допомогою ключового слова async def.
+квіт. 27, 2026 1:41:07 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Програма повинна виводити повідомлення &quot;Початок&quot; перед першою паузою.
+квіт. 27, 2026 1:41:07 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Програма повинна виводити повідомлення &quot;В процесі&quot; після першої паузи і перед другою паузою.
+квіт. 27, 2026 1:41:07 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна виводити повідомлення &quot;Кінець&quot; після другої паузи.
+квіт. 27, 2026 1:41:07 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 5 Програма повинна використовувати метод await asyncio.sleep() для виконання пауз.
+квіт. 27, 2026 1:41:07 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 6 Перша пауза повинна тривати 3 секунди. Друга пауза повинна тривати 2 секунди.
+квіт. 27, 2026 1:41:07 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 7 Програма повинна використовувати метод asyncio.run() для запуску основної корутини, що містить логіку виконання задач і пауз.
+квіт. 27, 2026 1:41:16 ПП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level14.task06 received.
+квіт. 27, 2026 1:41:18 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 27, 2026 1:41:18 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:105 y:32| Location on screen : java.awt.Point[x=1071,y=767]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(105,32),absolute(1071,767),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@30a9227b,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 27, 2026 1:41:18 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 27, 2026 1:41:18 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 27, 2026 1:42:15 ПП com.homework.plugin.service.TaskValidationService validateTask
+INFO: Validation task ua.javarush.python.core.level14.task06
+квіт. 27, 2026 1:42:15 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Running task ua.javarush.python.core.level14.task06 on the server.
+квіт. 27, 2026 1:42:15 ПП com.homework.plugin.service.TaskValidationService$ValidationProcess run
+INFO: Run result for task ua.javarush.python.core.level14.task06 received.
+квіт. 27, 2026 1:42:18 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 1 Програма повинна включати асинхронну функцію, яка приймає дві змінні: рядок і затримку в секундах.
+квіт. 27, 2026 1:42:18 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 2 Асинхронна функція повинна виводити рядок після очікування на вказану кількість секунд за допомогою методу `await asyncio.sleep()`.
+квіт. 27, 2026 1:42:18 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 3 Програма повинна створювати дві задачі, кожна з яких викликає асинхронну функцію з різними рядками і затримками.
+квіт. 27, 2026 1:42:18 ПП com.homework.plugin.panel.SwingConditionPanel lambda$animateValidationResult$1
+WARNING: 4 Програма повинна запускати створені задачі одночасно, використовуючи метод `asyncio.run()`.
+квіт. 27, 2026 2:18:30 ПП com.homework.plugin.popup.condition.TaskPreview$TaskPreviewContent <init>
+INFO: Task condition for task ua.javarush.python.core.level14.task07 received.
+квіт. 27, 2026 2:18:31 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Open pressed
+квіт. 27, 2026 2:18:31 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: MouseEvent recieved : x:110 y:24| Location on screen : java.awt.Point[x=1076,y=759]Object : java.awt.event.MouseEvent[MOUSE_PRESSED,(110,24),absolute(1076,759),button=1,modifiers=Button1,extModifiers=Button1,clickCount=1] on com.homework.plugin.component.DialogButton[,283,16,243x44,alignmentX=0.0,alignmentY=0.5,border=com.intellij.ui.RoundedLineBorder@38682baf,flags=16777504,maximumSize=,minimumSize=java.awt.Dimension[width=243,height=44],preferredSize=java.awt.Dimension[width=243,height=44],defaultIcon=,disabledIcon=,disabledSelectedIcon=,margin=com.intellij.util.ui.JBInsets[top=0,left=0,bottom=0,right=0],paintBorder=true,paintFocus=true,pressedIcon=,rolloverEnabled=true,rolloverIcon=,rolloverSelectedIcon=,selectedIcon=,text=Відкрити,defaultCapable=true]
+квіт. 27, 2026 2:18:31 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: PopUpClosed
+квіт. 27, 2026 2:18:31 ПП com.homework.plugin.popup.condition.TaskPreview$Footer$2 mousePressed
+INFO: Task selected
+квіт. 27, 2026 10:02:28 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 27, 2026 10:02:28 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 27, 2026 10:02:28 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 27, 2026 10:02:28 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 28, 2026 3:09:24 ПП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 28, 2026 3:09:24 ПП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project javarush-project ...
+квіт. 28, 2026 3:09:24 ПП com.homework.plugin.service.IdeaInterfaceService setUpPluginInterface
+INFO: Plugin interface set.
+квіт. 28, 2026 3:09:24 ПП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isAuthenticated : true
+квіт. 28, 2026 3:09:24 ПП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isCurrentProjectEqualToNeeded : true
+квіт. 28, 2026 3:09:24 ПП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: Starting tool window initiation
+квіт. 28, 2026 5:37:51 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 28, 2026 5:37:51 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+квіт. 28, 2026 5:37:51 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Synchronizers stopped
+квіт. 28, 2026 5:37:51 ПП com.homework.plugin.MyPluginProjectCloser canClose
+INFO: Project javarush-project closed
+трав. 01, 2026 10:11:31 ПП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project reaction_bot ...
+трав. 01, 2026 10:11:31 ПП com.homework.plugin.MyStartUpActivity runActivity
+INFO: Startup activity for project reaction_bot ...
+трав. 01, 2026 10:11:31 ПП com.homework.plugin.service.IdeaInterfaceService setUpPluginInterface
+INFO: Plugin interface set.
+трав. 01, 2026 10:11:31 ПП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isAuthenticated : true
+трав. 01, 2026 10:11:31 ПП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: isCurrentProjectEqualToNeeded : false
+трав. 01, 2026 10:11:31 ПП com.homework.plugin.MyStartUpActivity lambda$runActivity$1
+INFO: Starting tool window initiation
